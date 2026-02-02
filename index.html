@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GWA Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="page">
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-mark" aria-hidden="true">GWA</div>
+                <div class="brand-copy">
+                    <h1>GWA Calculator</h1>
+                    <p class="subtitle">Compute your General Weighted Average in seconds.</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+            <section class="info-panel">
+                <h2>Hi, Hello!</h2>
+                <p>I'm Mark Oliver, a BSIT student. I built this web-tool to help you calculate your General Weighted Average (GWA) mabilis at ac-cute-rate.</p>
+            </section>
+        
+            <section class="calculator-container" aria-label="GWA Calculator">
+                <div class="card-header">
+                    <div class="card-header-row">
+                        <h3 class="card-title">Calculator</h3>
+                        <div class="theme-switcher" aria-label="Theme toggle">
+                            <input type="checkbox" id="theme-toggle">
+                            <label for="theme-toggle" class="slider"></label>
+                        </div>
+                    </div>
+                    <p class="card-subtitle">Enter how many subjects you have, then fill in grades and units.</p>
+                </div>
+
+                <div class="setup-section">
+                    <label for="num-subjects">Number of Subjects</label>
+                    <div class="setup-controls">
+                        <input type="number" id="num-subjects" min="1" placeholder="e.g. 8">
+                        <button id="generate-fields-btn" class="icon-btn" aria-label="Generate subject fields">+</button>
+                    </div>
+                </div>
+        
+                <div id="subject-inputs-container"></div>
+        
+                <div id="actions-section" class="hidden">
+                    <button id="reset-btn">Reset</button>
+                    <button id="calculate-gwa-btn">Calculate GWA</button>
+                </div>
+        
+                <div id="result-container"></div>
+
+                <button id="share-btn" class="hidden">Copy Link to Share</button>
+            </section>
+        </div>
+    </div>
+</main>
+
+    <script src="script.js"></script>
+</body>
+</html>
